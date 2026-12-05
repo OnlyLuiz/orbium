@@ -12,9 +12,10 @@
 body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden;position:relative;transition:background .4s,color .4s;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
 button,a{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}
 a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+#deco.m{left:0;width:100%;margin-left:0;overflow:hidden}#deco.m svg{width:100%}
 #deco{position:absolute;top:0;left:50%;width:1440px;margin-left:-720px;height:100%;pointer-events:none;z-index:0;overflow:visible}
 #deco .p{position:absolute;border-radius:50%;animation:fl 9s ease-in-out infinite alternate;box-shadow:0 0 0 2px var(--ring)}#deco .p:nth-child(even){animation-duration:13s;animation-direction:alternate-reverse}
-@keyframes fl{to{transform:translate(0,16px)}}
+@keyframes fl{to{transform:translate(0,16px)}}@keyframes spin{to{transform:rotate(360deg)}}.lgw{display:flex;animation:fl 6s ease-in-out infinite alternate}.bm svg,footer svg{animation:spin 40s linear infinite}
 #deco svg{position:absolute;inset:0;width:1440px;height:100%;overflow:visible}
 .top{position:fixed;z-index:50;top:calc(14px + env(safe-area-inset-top,0px));left:0;right:0;display:flex;align-items:center;justify-content:center;gap:16px;padding:0 16px;pointer-events:none}
 .top>*{pointer-events:auto}
@@ -26,7 +27,7 @@ nav a{padding:8px 22px;border-radius:20px;text-decoration:none;font-size:14px;tr
 main{position:relative;z-index:2}
 section{max-width:1160px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
 .hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-top:110px;padding-bottom:40px}
-.hero svg{width:clamp(110px,16vw,150px);height:auto;animation:fl 6s ease-in-out infinite alternate;filter:drop-shadow(0 12px 28px rgba(103,91,215,.35))}
+.hero svg{width:clamp(110px,16vw,150px);height:auto;animation:spin 40s linear infinite;filter:drop-shadow(0 12px 28px rgba(103,91,215,.35))}
 h1{font-weight:400;letter-spacing:.2em;text-transform:uppercase;font-size:clamp(22px,4.2vw,44px);line-height:1.3;margin:30px 0 14px;max-width:960px}
 h1 b{font-weight:500;color:var(--accent)}h1 i{font-style:normal;color:var(--primary)}h1 u{text-decoration:none;color:var(--secondary)}
 .lead{max-width:640px;color:var(--muted);font-size:clamp(16px,2vw,19px);margin:0 0 28px}
@@ -54,7 +55,19 @@ h1 b{font-weight:500;color:var(--accent)}h1 i{font-style:normal;color:var(--prim
 footer{position:relative;z-index:2;text-align:center;padding:90px 20px 50px;color:var(--muted)}footer svg{width:54px;height:54px}footer b{display:block;color:var(--text);letter-spacing:.3em;font-weight:300;font-size:20px;margin:10px 0 4px}
 .sp{height:clamp(70px,12vw,140px)}
 .rv{opacity:0;transform:translateY(40px) scale(.98);filter:blur(5px);transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease)}.rv.in{opacity:1;transform:none;filter:none}
-@media(max-width:760px){.bm span{display:none}.bm{left:14px}nav a{padding:8px 12px;font-size:13px}.top{justify-content:flex-end}#deco{opacity:.5}}
+@media(max-width:760px){
+.top{top:0;justify-content:space-between;padding:calc(10px + env(safe-area-inset-top,0px)) 16px 10px;background:color-mix(in srgb,var(--bg) 90%,transparent);border-bottom:1px solid var(--line);pointer-events:auto}
+.bm{position:static;font-size:15px;letter-spacing:.32em;gap:10px}.bm svg{width:36px;height:36px}
+.tg{width:42px;height:42px}
+nav{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(92vw,380px);height:54px;padding:0 6px;justify-content:space-around;z-index:60}
+nav a{flex:1;text-align:center;padding:10px 4px;font-size:14px}
+html{scroll-padding-top:80px}
+.hero{min-height:100svh;padding-top:96px}
+h1{letter-spacing:.12em;font-size:clamp(21px,6.2vw,28px)}
+.box{border-radius:30px}.pc{border-radius:30px}.pc h3{font-size:19px;letter-spacing:.16em}
+.hd2{letter-spacing:.18em}
+footer{padding-bottom:120px}
+#deco{opacity:.38}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}.rv{opacity:1;transform:none;filter:none}}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="g0" x1="122.5" y1="81.7" x2="122.5" y2="163.3" gradientUnits="userSpaceOnUse"><stop stop-color="#13157C"/><stop offset=".5" stop-color="#84157B"/><stop offset="1" stop-color="#EA7BE1"/></linearGradient><linearGradient id="g1" x1="32" y1="132" x2="213" y2="132" gradientUnits="userSpaceOnUse"><stop stop-color="#13157C"/><stop offset=".78" stop-color="#84157B"/><stop offset="1" stop-color="#8385EC"/></linearGradient><linearGradient id="g2" x1="188" y1="52" x2="72" y2="42" gradientUnits="userSpaceOnUse"><stop stop-color="#8385EC"/><stop offset=".4" stop-color="#84157B"/><stop offset="1" stop-color="#13157C"/></linearGradient><linearGradient id="g3" x1="64" y1="117" x2="122" y2="54" gradientUnits="userSpaceOnUse"><stop stop-color="#8385EC"/><stop offset=".48" stop-color="#13157C"/><stop offset="1" stop-color="#B01C6B"/></linearGradient><linearGradient id="g4" x1="181" y1="127" x2="132" y2="186" gradientUnits="userSpaceOnUse"><stop stop-color="#8385EC"/><stop offset=".48" stop-color="#13157C"/><stop offset="1" stop-color="#B01C6B"/></linearGradient>
@@ -63,7 +76,7 @@ footer{position:relative;z-index:2;text-align:center;padding:90px 20px 50px;colo
 <div id="deco" aria-hidden="true"></div>
 <div class="top"><a class="bm" href="#inicio" aria-label="Orbium"><svg viewBox="0 0 245 245"><use href="#lg"/></svg><span>ORBIUM</span></a><nav aria-label="Principal"><a href="#sobre">Sobre</a><a href="#produtos">Produtos</a><a href="#solucoes">Soluções</a></nav><button class="tg" id="tg" aria-label="Alternar tema claro e escuro"></button></div>
 <main>
-<section class="hero" id="inicio"><svg viewBox="0 0 245 245" role="img" aria-label="Logo da Orbium"><use href="#lg"/></svg>
+<section class="hero" id="inicio"><div class="lgw"><svg viewBox="0 0 245 245" role="img" aria-label="Logo da Orbium"><use href="#lg"/></svg></div>
 <h1><b>Tecnologia</b> em torno dos seus <i>objetivos</i></h1>
 <p class="lead">A Orbium transforma objetivos em soluções digitais. Criamos ferramentas próprias e desenvolvemos soluções personalizadas para simplificar processos, organizar informações e ajudar pessoas e organizações a chegarem mais longe.</p>
 <a class="btn" href="#produtos">Conhecer os produtos</a></section>
@@ -89,7 +102,9 @@ tg.onclick=()=>{th=th=='dark'?'light':'dark';try{localStorage.setItem('orbium:th
 document.getElementById('yr').textContent=new Date().getFullYear();
 /* planetas e órbitas */
 const P=[[40,330,200,'n'],[1060,80,110,'a'],[1290,200,90,'s'],[100,1000,130,'s'],[1260,1150,150,'n'],[60,1500,100,'a'],[1200,1800,120,'p'],[120,2100,170,'n'],[1280,2300,90,'s']],C={n:'var(--navy)',a:'var(--accent)',s:'var(--secondary)',p:'var(--primary)'};
-document.getElementById('deco').innerHTML=`<svg><g stroke="var(--text)" stroke-width="3"><line x1="1110" y1="135" x2="1300" y2="215"/><line x1="170" y1="1050" x2="110" y2="1480"/><line x1="1260" y1="1210" x2="1220" y2="1800"/></g></svg>`+P.map(p=>`<i class="p" style="left:${p[0]}px;top:${p[1]}px;width:${p[2]}px;height:${p[2]}px;background:${C[p[3]]}"></i>`).join('');
+const P2=[[-45,230,110,'n'],[310,110,70,'a'],[335,790,60,'s'],[-25,980,90,'s'],[315,1450,100,'n'],[5,1900,70,'a'],[325,2350,80,'p'],[-35,2800,100,'n'],[320,3200,70,'s']],dc=document.getElementById('deco'),mq=matchMedia('(max-width:760px)');
+function drawDeco(){const m=mq.matches,L=m?P2:P;dc.className=m?'m':'';dc.innerHTML=(m?'':`<svg><g stroke="var(--text)" stroke-width="3"><line x1="1110" y1="135" x2="1300" y2="215"/><line x1="170" y1="1050" x2="110" y2="1480"/><line x1="1260" y1="1210" x2="1220" y2="1800"/></g></svg>`)+L.map(p=>`<i class="p" style="left:${p[0]}px;top:${p[1]}px;width:${p[2]}px;height:${p[2]}px;background:${C[p[3]]}"></i>`).join('')}
+drawDeco();mq.addEventListener('change',drawDeco);
 /* revelar ao rolar + menu ativo */
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach((e,i)=>{e.style.transitionDelay=(i%4)*90+'ms';io.observe(e)});
 const L=[...document.querySelectorAll('nav a')],so=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)L.forEach(a=>a.classList.toggle('on',a.hash=='#'+x.target.id))}),{rootMargin:'-45% 0px -50% 0px'});['sobre','produtos','solucoes'].forEach(i=>so.observe(document.getElementById(i)));
